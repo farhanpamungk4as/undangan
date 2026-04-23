@@ -1,0 +1,23 @@
+{
+  "name": "undangan-farhan-chika",
+  "version": "1.0.0",
+  "private": true,
+  "type": "commonjs",
+  "scripts": {
+    "build": "node scripts/build-netlify.cjs",
+    "build:netlify": "node scripts/build-netlify.cjs",
+    "start": "node server.js",
+    "dev": "node server.js",
+    "wishes:list": "node scripts/list-supabase-wishes.cjs",
+    "wishes:migrate": "node scripts/migrate-wishes-to-supabase.cjs",
+    "wishes:reset": "node scripts/reset-supabase-wishes.cjs"
+  },
+  "dependencies": {
+    "@netlify/blobs": "^10.7.4",
+    "express": "^5.1.0",
+    "multer": "^2.0.2"
+  },
+  "devDependencies": {
+    "netlify-cli": "^24.10.0"
+  }
+}

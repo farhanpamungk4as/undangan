@@ -1,0 +1,10 @@
+node_modules/
+uploads/
+dist/
+.netlify/
+.env
+.env.local
+.env.*
+!.env.example
+.runtime/*.sqlite
+.runtime/*.sqlite-*

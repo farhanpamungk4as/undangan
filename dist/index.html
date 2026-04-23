@@ -1,0 +1,567 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<title>Undangan Pernikahan Farhan &amp; Chika</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="preload" as="image" href="shaffa-1248.jpg" fetchpriority="high">
+<link rel="preload" as="image" href="shaffa-1156%20%281%29.jpg" fetchpriority="high">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="stage">
+    <div class="shell">
+      <div class="shell-bg" aria-hidden="true">
+        <div class="shell-bg__image"><img src="shaffa-1248.jpg" alt="" decoding="async"></div>
+        <div class="shell-bg__overlay"></div>
+        <div class="shell-bg__glow"></div>
+      </div>
+      <div class="panel-dots" aria-hidden="true"></div>
+
+      <!-- Cover Screen -->
+      <div class="cover-screen" id="coverScreen">
+        <div class="panel__bg"><img src="shaffa-1156 (1).jpg" alt="Farhan dan Chika" decoding="async"></div>
+        <div class="panel__overlay"></div>
+        <div class="panel__glow"></div>
+        <div class="petal-rain" id="petalRain" aria-hidden="true"></div>
+        <div class="cover-content">
+          <div class="cover-copy">
+            <p class="topline">Wedding Invitation</p>
+            <h1 class="cover-title">Farhan &amp; Chika</h1>
+            <p class="cover-date">Minggu, 10 Mei 2026</p>
+          </div>
+          <div class="cover-bottom">
+            <div class="guest-stack">
+              <p class="tiny-label">To</p>
+              <h2 class="guest-name" id="coverGuestName">Bapak/Ibu/Saudara/i</h2>
+            </div>
+            <div class="open-button-wrap">
+              <button type="button" class="open-button" id="openInvitation">
+                <svg class="btn-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <circle cx="8.5" cy="14" r="5"></circle><circle cx="15.5" cy="14" r="5"></circle>
+                  <path d="M6 8 C6 5.8 7 4 8.5 4 C9.5 4 10.3 4.8 10.8 6"></path>
+                  <path d="M18 8 C18 5.8 17 4 15.5 4 C14.5 4 13.7 4.8 13.2 6"></path>
+                  <path d="M10.8 6 Q12 7.5 13.2 6"></path>
+                </svg>
+                Open Invitation
+              </button>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Loader Screen -->
+      <div class="loader-screen" id="loaderScreen" aria-hidden="true">
+        <div style="position:absolute;inset:0;pointer-events:none;background:radial-gradient(circle at 50% 38%, rgba(197,166,108,0.07), transparent 56%);"></div>
+        <div class="loader-inner">
+          <svg class="loader-ornament" viewBox="0 0 56 120" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+            <path d="M28 24 C28 44 28 70 28 118" stroke="#738b6a" stroke-width="2" stroke-linecap="round" fill="none"/>
+            <path d="M28 70 C21 61 18 50 21 43 C27 49 28 60 28 70Z" fill="#7d946f" opacity="0.82"/>
+            <path d="M29 88 C36 78 40 66 37 58 C31 65 29 78 29 88Z" fill="#8ca280" opacity="0.76"/>
+            <g transform="translate(28 18)">
+              <ellipse cx="0" cy="-9" rx="7" ry="11" fill="#f5e7d8" stroke="#cfb095" stroke-width="0.9"/>
+              <ellipse cx="9" cy="-1" rx="7" ry="11" transform="rotate(72 9 -1)" fill="#f1dfcd" stroke="#caa78d" stroke-width="0.9"/>
+              <ellipse cx="5" cy="9" rx="7" ry="11" transform="rotate(144 5 9)" fill="#f8efe3" stroke="#d8c2ad" stroke-width="0.9"/>
+              <ellipse cx="-5" cy="9" rx="7" ry="11" transform="rotate(216 -5 9)" fill="#f3e1d1" stroke="#cfb29a" stroke-width="0.9"/>
+              <ellipse cx="-9" cy="-1" rx="7" ry="11" transform="rotate(288 -9 -1)" fill="#f7ecde" stroke="#d8c1ac" stroke-width="0.9"/>
+              <circle cx="0" cy="0" r="4.8" fill="#e0bb98"/>
+            </g>
+          </svg>
+          <p class="loader-kicker">designed and created by</p>
+          <h3 class="loader-name serif">Farhan Pamungkas<br><span>&amp; Wife</span></h3>
+          <div class="loader-sep" aria-hidden="true">
+            <span class="loader-sep__line"></span><span class="loader-sep__gem"></span><span class="loader-sep__line"></span>
+          </div>
+          <p class="loader-contact">Contact Us · <a href="https://wa.me/6281234567890" target="_blank" rel="noreferrer">Hubungi Kami</a></p>
+          <div class="loader-bar-wrap" role="progressbar" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0" id="loaderBarWrap">
+            <div class="loader-bar" id="loaderBar"></div>
+          </div>
+          <p class="loader-hint" id="loaderHint">Membuka undangan…</p>
+        </div>
+      </div>
+
+      <main class="app-main" id="appMain">
+
+        <!-- SLIDE 1 — The Couple -->
+        <section class="panel panel--focus is-active" id="panelStory" data-panel>
+          <div class="panel__content focus-content">
+            <div class="focus-stack focus-stack--story">
+              <section class="specimen-board animate scale" style="--delay:0.08s;" aria-label="Mempelai Farhan dan Chika">
+                <svg class="specimen-flower" viewBox="0 0 56 120" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+                  <path d="M29 26 C28 42 28 60 28 108" stroke="#6f8767" stroke-width="2.2" stroke-linecap="round" fill="none"/>
+                  <path d="M28 70 C22 62 18 53 20 47 C26 52 29 61 28 70Z" fill="#728969" opacity="0.85"/>
+                  <path d="M29 84 C36 76 39 66 36 60 C31 66 29 76 29 84Z" fill="#83997a" opacity="0.78"/>
+                  <g transform="translate(28 20)">
+                    <ellipse cx="0" cy="-10" rx="7" ry="12" fill="#f4e7d9" stroke="#ccb098" stroke-width="1"/>
+                    <ellipse cx="9" cy="-1" rx="7" ry="12" transform="rotate(72 9 -1)" fill="#f0e1d1" stroke="#c6aa93" stroke-width="1"/>
+                    <ellipse cx="5" cy="10" rx="7" ry="12" transform="rotate(144 5 10)" fill="#f8f0e5" stroke="#d7c1af" stroke-width="1"/>
+                    <ellipse cx="-5" cy="10" rx="7" ry="12" transform="rotate(216 -5 10)" fill="#f2e2d2" stroke="#ceb39c" stroke-width="1"/>
+                    <ellipse cx="-9" cy="-1" rx="7" ry="12" transform="rotate(288 -9 -1)" fill="#f6ecdf" stroke="#d7c1ad" stroke-width="1"/>
+                    <circle cx="0" cy="0" r="5.2" fill="#e1be9f"/>
+                  </g>
+                </svg>
+                <header class="specimen-head">
+                  <p class="specimen-kicker">Wedding Expedition · 2026</p>
+                  <h2 class="specimen-title serif">Farhan <span>&amp; Chika</span></h2>
+                  <p class="specimen-subtitle serif">Bismillah, menuju ikatan yang diberkahi — dengan cinta, ketenangan, dan doa yang baik.</p>
+                </header>
+                <div class="specimen-cards">
+                  <article class="specimen-person specimen-person--groom">
+                    <div class="specimen-person__sheet">
+                      <figure class="specimen-person__photo" aria-label="Foto Farhan">
+                        <button type="button" class="specimen-photo-trigger" data-photo-src="shaffa-0904.jpg" data-photo-name="Farhan Pamungkas" data-photo-role="Mempelai Pria" data-photo-alt="Farhan Pamungkas" aria-label="Lihat foto lengkap Farhan Pamungkas">
+                          <img src="shaffa-0904.jpg" alt="Farhan" decoding="async">
+                          <span class="specimen-photo-trigger__badge" aria-hidden="true">
+                            <span class="specimen-photo-trigger__spark"></span>
+                            <span class="specimen-photo-trigger__label">Tahan</span>
+                          </span>
+                        </button>
+                      </figure>
+                      <div class="specimen-person__body">
+                        <h3 class="specimen-person__name serif">Farhan Pamungkas</h3>
+                        <p class="specimen-person__role">Mempelai Pria</p>
+                        <p class="specimen-person__meta">Putra Ketiga dari<br>Bpk. Hariyadi Wahyu Pamungkas &amp; Ibu Sri Wahyuningsih</p>
+                        <svg class="specimen-person__sprig" viewBox="0 0 22 34" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><path d="M11 32 C11 24 11 16 11 6" stroke="#7b9172" stroke-width="1.2" stroke-linecap="round" fill="none"/><path d="M11 24 C8 21 6 17 8 14 C11 17 11 22 11 24Z" fill="rgba(125,151,112,0.48)"/><path d="M11 18 C14 15 16 10 14 8 C11 11 11 16 11 18Z" fill="rgba(125,151,112,0.42)"/><ellipse cx="11" cy="7" rx="3.6" ry="5.6" fill="rgba(247,225,209,0.84)" stroke="rgba(202,168,146,0.56)" stroke-width="0.65"/><circle cx="11" cy="7" r="1.6" fill="#dfbc9b"/></svg>
+                      </div>
+                    </div>
+                  </article>
+                  <article class="specimen-person specimen-person--bride">
+                    <div class="specimen-person__sheet">
+                      <figure class="specimen-person__photo" aria-label="Foto Chika">
+                        <button type="button" class="specimen-photo-trigger" data-photo-src="shaffa-0972.jpg" data-photo-name="Bucika Hasanah Putri" data-photo-role="Mempelai Wanita" data-photo-alt="Bucika Hasanah Putri" aria-label="Lihat foto lengkap Bucika Hasanah Putri">
+                          <img src="shaffa-0972.jpg" alt="Chika" loading="lazy" decoding="async">
+                          <span class="specimen-photo-trigger__badge" aria-hidden="true">
+                            <span class="specimen-photo-trigger__spark"></span>
+                            <span class="specimen-photo-trigger__label">Tahan</span>
+                          </span>
+                        </button>
+                      </figure>
+                      <div class="specimen-person__body">
+                        <h3 class="specimen-person__name serif">Bucika Hasanah Putri</h3>
+                        <p class="specimen-person__role">Mempelai Wanita</p>
+                        <p class="specimen-person__meta">Putri Keempat dari<br>Bpk. Husein Bafari &amp; Ibu Dasmiati</p>
+                        <svg class="specimen-person__sprig" viewBox="0 0 22 34" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><path d="M11 32 C11 24 11 16 11 6" stroke="#7b9172" stroke-width="1.2" stroke-linecap="round" fill="none"/><path d="M11 24 C8 21 6 17 8 14 C11 17 11 22 11 24Z" fill="rgba(125,151,112,0.48)"/><path d="M11 18 C14 15 16 10 14 8 C11 11 11 16 11 18Z" fill="rgba(125,151,112,0.42)"/><ellipse cx="11" cy="7" rx="3.6" ry="5.6" fill="rgba(247,225,209,0.84)" stroke="rgba(202,168,146,0.56)" stroke-width="0.65"/><circle cx="11" cy="7" r="1.6" fill="#dfbc9b"/></svg>
+                      </div>
+                    </div>
+                  </article>
+                </div>
+              </section>
+              <div class="specimen-footer animate" style="--delay:0.16s;">
+                <p class="specimen-date serif">Minggu,<br>10 Mei 2026</p>
+                <div class="specimen-footer__cta">
+                  <span class="specimen-stamp" aria-hidden="true">Baca Hadist</span>
+                  <button type="button" class="specimen-next" id="storyVerseCue" aria-label="Swipe ke atas untuk melihat hadist pernikahan">
+                    <svg viewBox="0 0 24 24" fill="none" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 6V18"></path><path d="M7 13L12 18L17 13"></path></svg>
+                  </button>
+                </div>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <!-- SLIDE 2 — Verse -->
+        <section class="panel panel--verse" id="panelVerse" data-panel>
+          <div class="panel__content" style="height:100%;display:flex;align-items:center;">
+            <div class="verse-stage">
+              <svg class="verse-stage__ornament" viewBox="0 0 56 120" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+                <path d="M28 24 C28 44 28 70 28 118" stroke="#738b6a" stroke-width="2" stroke-linecap="round" fill="none"/>
+                <path d="M28 70 C21 61 18 50 21 43 C27 49 28 60 28 70Z" fill="#7d946f" opacity="0.82"/>
+                <path d="M29 88 C36 78 40 66 37 58 C31 65 29 78 29 88Z" fill="#8ca280" opacity="0.76"/>
+                <g transform="translate(28 18)"><ellipse cx="0" cy="-9" rx="7" ry="11" fill="#f5e7d8" stroke="#cfb095" stroke-width="0.9"/><ellipse cx="9" cy="-1" rx="7" ry="11" transform="rotate(72 9 -1)" fill="#f1dfcd" stroke="#caa78d" stroke-width="0.9"/><ellipse cx="5" cy="9" rx="7" ry="11" transform="rotate(144 5 9)" fill="#f8efe3" stroke="#d8c2ad" stroke-width="0.9"/><ellipse cx="-5" cy="9" rx="7" ry="11" transform="rotate(216 -5 9)" fill="#f3e1d1" stroke="#cfb29a" stroke-width="0.9"/><ellipse cx="-9" cy="-1" rx="7" ry="11" transform="rotate(288 -9 -1)" fill="#f7ecde" stroke="#d8c1ac" stroke-width="0.9"/><circle cx="0" cy="0" r="4.8" fill="#e0bb98"/></g>
+              </svg>
+              <header class="verse-stage__head animate" style="--delay:0.08s;" aria-labelledby="storyVerseLabel">
+                <p class="verse-stage__kicker">Renungan Pernikahan</p>
+                <h2 class="verse-stage__title serif" id="storyVerseLabel">Allah <span>Menolong</span></h2>
+              </header>
+              <div class="verse-stage__body animate scale" style="--delay:0.14s;">
+                <div class="verse-stage__hanger">
+                  <article class="verse-stage__quote" aria-label="Hadist pernikahan">
+                    <p class="specimen-quote__text serif">"<mark class="verse-stage__emphasis">Allah</mark> akan menolong orang yang menikah untuk menjaga kehormatannya."</p>
+                    <p class="specimen-quote__note">Tak perlu takut melangkah. Dalam niat yang baik, Allah hadirkan pertolongan dan bukakan jalan yang lapang.</p>
+                    <p class="verse-stage__ref">HR. Tirmidzi · No. 1655</p>
+                  </article>
+                </div>
+              </div>
+              <footer class="verse-stage__footer animate" style="--delay:0.22s;">
+                <span class="specimen-stamp" aria-hidden="true">Lanjut ke Acara</span>
+                <button type="button" class="specimen-next" id="verseCountdownCue" aria-label="Lanjut ke countdown">
+                  <svg viewBox="0 0 24 24" fill="none" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 6V18"></path><path d="M7 13L12 18L17 13"></path></svg>
+                </button>
+              </footer>
+            </div>
+          </div>
+        </section>
+
+        <!-- SLIDE 3 — Countdown -->
+        <section class="panel panel--countdown" id="panelCountdown" data-panel>
+          <div class="panel__content" style="height:100%;display:flex;align-items:center;">
+            <div class="cdown-stage">
+              <svg class="cdown-ornament" viewBox="0 0 56 120" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+                <path d="M28 24 C28 44 28 70 28 118" stroke="#738b6a" stroke-width="2" stroke-linecap="round" fill="none"/>
+                <path d="M28 70 C21 61 18 50 21 43 C27 49 28 60 28 70Z" fill="#7d946f" opacity="0.82"/>
+                <path d="M29 88 C36 78 40 66 37 58 C31 65 29 78 29 88Z" fill="#8ca280" opacity="0.76"/>
+                <g transform="translate(28 18)"><ellipse cx="0" cy="-9" rx="7" ry="11" fill="#f5e7d8" stroke="#cfb095" stroke-width="0.9"/><ellipse cx="9" cy="-1" rx="7" ry="11" transform="rotate(72 9 -1)" fill="#f1dfcd" stroke="#caa78d" stroke-width="0.9"/><ellipse cx="5" cy="9" rx="7" ry="11" transform="rotate(144 5 9)" fill="#f8efe3" stroke="#d8c2ad" stroke-width="0.9"/><ellipse cx="-5" cy="9" rx="7" ry="11" transform="rotate(216 -5 9)" fill="#f3e1d1" stroke="#cfb29a" stroke-width="0.9"/><ellipse cx="-9" cy="-1" rx="7" ry="11" transform="rotate(288 -9 -1)" fill="#f7ecde" stroke="#d8c1ac" stroke-width="0.9"/><circle cx="0" cy="0" r="4.8" fill="#e0bb98"/></g>
+              </svg>
+              <header class="cdown-head animate" style="--delay:0.08s;">
+                <h2 class="cdown-title serif">Hari Pernikahan</h2>
+                <p class="cdown-kicker">Save The Date</p>
+                <div class="cdown-date-row" aria-label="Minggu, 10 Mei 2026 pukul 11.00 sampai 14.00 WIB">
+                  <div class="cdown-date-main">
+                    <span class="cdown-date-rule" aria-hidden="true"></span>
+                    <p class="cdown-date-text serif">Minggu, 10 Mei 2026</p>
+                    <span class="cdown-date-rule" aria-hidden="true"></span>
+                  </div>
+                  <p class="cdown-date-sub">Pukul 11.00 - 14.00 WIB</p>
+                </div>
+              </header>
+              <div class="cdown-board animate scale" style="--delay:0.14s;">
+                <div class="cdown-grid" role="timer" aria-label="Waktu menuju hari pernikahan">
+                  <article class="cdown-unit"><div class="cdown-unit__ring" id="cdRingDays"><div class="cdown-unit__core"><strong class="cdown-unit__value serif" id="cdDays">--</strong></div></div><p class="cdown-unit__label">Hari</p></article>
+                  <article class="cdown-unit"><div class="cdown-unit__ring" id="cdRingHours"><div class="cdown-unit__core"><strong class="cdown-unit__value serif" id="cdHours">--</strong></div></div><p class="cdown-unit__label">Jam</p></article>
+                  <article class="cdown-unit"><div class="cdown-unit__ring" id="cdRingMinutes"><div class="cdown-unit__core"><strong class="cdown-unit__value serif" id="cdMinutes">--</strong></div></div><p class="cdown-unit__label">Menit</p></article>
+                  <article class="cdown-unit"><div class="cdown-unit__ring" id="cdRingSeconds"><div class="cdown-unit__core"><strong class="cdown-unit__value serif" id="cdSeconds">--</strong></div></div><p class="cdown-unit__label">Detik</p></article>
+                </div>
+                <div class="cdown-location">
+                  <p class="cdown-loc-label">Lokasi Acara</p>
+                  <p class="cdown-loc-name serif">Gelanggang Remaja Kecamatan Cipayung</p>
+                  <p class="cdown-loc-addr">Jl. Bantar Jati No. 2, Kelurahan Setu, Cipayung, Jakarta Timur</p>
+                </div>
+              </div>
+              <footer class="cdown-footer animate" style="--delay:0.22s;">
+                <a class="cdown-map-btn" href="https://maps.app.goo.gl/pQnzrtpESiX1bbkYA" target="_blank" rel="noreferrer">
+                  <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+                  Buka Maps
+                </a>
+                <div class="cdown-footer__next">
+                  <span class="specimen-stamp" aria-hidden="true">Ucapan</span>
+                  <button type="button" class="specimen-next" id="countdownWishesCue" aria-label="Lanjut ke ucapan dan doa">
+                    <svg viewBox="0 0 24 24" fill="none" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 6V18"></path><path d="M7 13L12 18L17 13"></path></svg>
+                  </button>
+                </div>
+              </footer>
+            </div>
+          </div>
+        </section>
+
+        <!-- SLIDE 4 — Ucapan & Doa -->
+        <section class="panel panel--wishes" id="panelWishes" data-panel aria-label="Ucapan dan Doa">
+          <div class="panel__content" style="height:100%;display:flex;">
+            <div class="wishes-stage">
+              <svg class="wishes-ornament" viewBox="0 0 56 120" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+                <path d="M28 24 C28 44 28 70 28 118" stroke="#738b6a" stroke-width="2" stroke-linecap="round" fill="none"/>
+                <path d="M28 70 C21 61 18 50 21 43 C27 49 28 60 28 70Z" fill="#7d946f" opacity="0.82"/>
+                <path d="M29 88 C36 78 40 66 37 58 C31 65 29 78 29 88Z" fill="#8ca280" opacity="0.76"/>
+                <g transform="translate(28 18)"><ellipse cx="0" cy="-9" rx="7" ry="11" fill="#f5e7d8" stroke="#cfb095" stroke-width="0.9"/><ellipse cx="9" cy="-1" rx="7" ry="11" transform="rotate(72 9 -1)" fill="#f1dfcd" stroke="#caa78d" stroke-width="0.9"/><ellipse cx="5" cy="9" rx="7" ry="11" transform="rotate(144 5 9)" fill="#f8efe3" stroke="#d8c2ad" stroke-width="0.9"/><ellipse cx="-5" cy="9" rx="7" ry="11" transform="rotate(216 -5 9)" fill="#f3e1d1" stroke="#cfb29a" stroke-width="0.9"/><ellipse cx="-9" cy="-1" rx="7" ry="11" transform="rotate(288 -9 -1)" fill="#f7ecde" stroke="#d8c1ac" stroke-width="0.9"/><circle cx="0" cy="0" r="4.8" fill="#e0bb98"/></g>
+              </svg>
+              <header class="wishes-head animate" style="--delay:0.08s;">
+                <p class="wishes-kicker">Doa &amp; Ucapan Selamat</p>
+                <h2 class="wishes-title serif">Tulis <span>Doamu</span></h2>
+              </header>
+              <div class="wishes-form-wrap animate" style="--delay:0.14s;">
+                <div class="wishes-form" id="wishesForm">
+                  <p class="wishes-form-label">Sampaikan ucapanmu</p>
+                  <input type="hidden" id="wishesAttendance" value="hadir">
+                  <input type="hidden" id="wishesSticker" value="">
+                  <input class="wishes-input" id="wishesName" type="text" placeholder="Nama kamu" maxlength="42" autocomplete="name">
+                  <div class="wishes-fieldset">
+                    <p class="wishes-form-label">Konfirmasi kehadiran</p>
+                    <div class="wishes-attendance" role="group" aria-label="Konfirmasi kehadiran">
+                      <button type="button" class="wishes-attendance__btn is-active" data-attendance="hadir" aria-pressed="true">Hadir</button>
+                      <button type="button" class="wishes-attendance__btn" data-attendance="masih_diusahakan" aria-pressed="false">Belum Pasti</button>
+                      <button type="button" class="wishes-attendance__btn" data-attendance="berhalangan" aria-pressed="false">Berhalangan</button>
+                    </div>
+                  </div>
+                  <div class="wishes-fieldset">
+                    <p class="wishes-form-label">Kirim sticker</p>
+                    <div class="wishes-sticker-row">
+                      <button type="button" class="wishes-sticker-toggle" id="wishesStickerToggle" aria-expanded="false" aria-controls="wishesStickerPicker">
+                        <span class="wishes-sticker-toggle__value">
+                          <span class="wishes-sticker-toggle__emoji" id="wishesStickerPreview" hidden aria-hidden="true"></span>
+                          <span class="wishes-sticker-toggle__text" id="wishesStickerToggleText">Pilih sticker</span>
+                        </span>
+                        <span class="wishes-sticker-toggle__chevron" id="wishesStickerToggleChevron">Buka</span>
+                      </button>
+                    </div>
+                    <div class="wishes-sticker-picker" id="wishesStickerPicker" hidden>
+                      <div class="wishes-stickers" aria-label="Pilih sticker ucapan">
+                        <button type="button" class="wishes-sticker-btn" data-sticker="🤍" aria-label="Sticker hati putih">🤍</button>
+                        <button type="button" class="wishes-sticker-btn" data-sticker="🌷" aria-label="Sticker bunga tulip">🌷</button>
+                        <button type="button" class="wishes-sticker-btn" data-sticker="💛" aria-label="Sticker hati kuning">💛</button>
+                        <button type="button" class="wishes-sticker-btn" data-sticker="✨" aria-label="Sticker kilau">✨</button>
+                        <button type="button" class="wishes-sticker-btn" data-sticker="🥹" aria-label="Sticker haru">🥹</button>
+                        <button type="button" class="wishes-sticker-btn" data-sticker="🤲" aria-label="Sticker doa">🤲</button>
+                        <button type="button" class="wishes-sticker-btn" data-sticker="🫶" aria-label="Sticker tangan hati">🫶</button>
+                        <button type="button" class="wishes-sticker-btn" data-sticker="💐" aria-label="Sticker buket bunga">💐</button>
+                        <button type="button" class="wishes-sticker-btn" data-sticker="🥰" aria-label="Sticker cinta">🥰</button>
+                        <button type="button" class="wishes-sticker-btn" data-sticker="🎉" aria-label="Sticker selebrasi">🎉</button>
+                        <button type="button" class="wishes-sticker-btn" data-sticker="🕊️" aria-label="Sticker merpati">🕊️</button>
+                        <button type="button" class="wishes-sticker-btn" data-sticker="💕" aria-label="Sticker hati pink">💕</button>
+                      </div>
+                    </div>
+                  </div>
+                  <textarea class="wishes-textarea" id="wishesMsg" placeholder="Tulis doa &amp; ucapan selamat…" maxlength="220"></textarea>
+                  <p class="wishes-form-warning" id="wishesWarning" role="alert" aria-live="polite" hidden></p>
+                  <div class="wishes-form-row">
+                    <span class="wishes-char-count" id="wishesCharCount">0 / 220</span>
+                    <button type="button" class="wishes-submit" id="wishesSubmit">Kirim Doa</button>
+                  </div>
+                </div>
+              </div>
+              <div class="wishes-feed" id="wishesFeed" aria-live="polite" aria-label="Daftar ucapan"></div>
+              <div class="wishes-more-wrap">
+                <button type="button" class="wishes-more-btn" id="wishesMoreBtn" hidden>Lihat Semua Ucapan</button>
+              </div>
+              <div class="wishes-footer animate" style="--delay:0.22s;">
+                <span class="wishes-count" id="wishesTotal"></span>
+                <div style="display:flex;align-items:center;gap:10px;">
+                  <span class="specimen-stamp" aria-hidden="true">Wedding Gift</span>
+                  <button type="button" class="specimen-next" id="wishesRekeningSue" aria-label="Lanjut ke amplop digital">
+                    <svg viewBox="0 0 24 24" fill="none" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 6V18"></path><path d="M7 13L12 18L17 13"></path></svg>
+                  </button>
+                </div>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <div class="wishes-modal" id="wishesModal" aria-hidden="true">
+          <div class="wishes-modal__veil" data-wishes-modal-close></div>
+          <div class="wishes-modal__dialog" role="dialog" aria-modal="true" aria-labelledby="wishesModalTitle" aria-describedby="wishesModalSummary">
+            <div class="wishes-modal__top">
+              <div class="wishes-modal__head">
+                <p class="wishes-modal__kicker">Semua Ucapan</p>
+                <h3 class="wishes-modal__title serif" id="wishesModalTitle">Doa &amp; Kehadiran</h3>
+                <p class="wishes-modal__summary" id="wishesModalSummary">Lihat seluruh tamu yang sudah mengirim ucapan.</p>
+              </div>
+              <button type="button" class="wishes-modal__close" id="wishesModalClose" aria-label="Tutup daftar ucapan">
+                <svg viewBox="0 0 24 24" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 6L6 18"></path><path d="M6 6L18 18"></path></svg>
+              </button>
+            </div>
+            <div class="wishes-modal__body">
+              <div class="wishes-modal__list" id="wishesModalList" aria-live="polite"></div>
+              <div class="wishes-modal__pager">
+                <button type="button" class="wishes-modal__nav" id="wishesModalPrev">Sebelumnya</button>
+                <p class="wishes-modal__page" id="wishesModalPage">01 / 01</p>
+                <button type="button" class="wishes-modal__nav" id="wishesModalNext">Berikutnya</button>
+              </div>
+            </div>
+            <div class="wishes-detail" id="wishesDetail" aria-hidden="true">
+              <div class="wishes-detail__veil" data-wishes-detail-close></div>
+              <div class="wishes-detail__dialog" role="dialog" aria-modal="true" aria-labelledby="wishesDetailTitle" aria-describedby="wishesDetailMessage">
+                <div class="wishes-detail__top">
+                  <div class="wishes-detail__head">
+                    <p class="wishes-detail__kicker">Ucapan Lengkap</p>
+                    <h4 class="wishes-detail__title serif" id="wishesDetailTitle">Tamu Undangan</h4>
+                    <div class="wishes-detail__meta">
+                      <span class="wishes-card__attendance wishes-card__attendance--belum_konfirmasi" id="wishesDetailAttendance">Belum Konfirmasi</span>
+                      <p class="wishes-detail__time" id="wishesDetailTime">Baru saja</p>
+                    </div>
+                  </div>
+                  <button type="button" class="wishes-modal__close" id="wishesDetailClose" aria-label="Tutup detail ucapan" data-wishes-detail-close>
+                    <svg viewBox="0 0 24 24" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 6L6 18"></path><path d="M6 6L18 18"></path></svg>
+                  </button>
+                </div>
+                <div class="wishes-detail__body">
+                  <div class="wishes-detail__intro">
+                    <span class="wishes-card__sticker wishes-detail__sticker" id="wishesDetailSticker" hidden aria-hidden="true"></span>
+                    <p class="wishes-detail__lead" id="wishesDetailLead">Doa dan ucapan penuh dari tamu undangan.</p>
+                  </div>
+                  <p class="wishes-detail__message serif" id="wishesDetailMessage"></p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- SLIDE 5 — Amplop Digital -->
+        <section class="panel panel--rekening" id="panelRekening" data-panel aria-label="Amplop Digital">
+          <div class="panel__content" style="height:100%;display:flex;align-items:center;">
+            <div class="rekening-stage">
+              <svg class="rekening-ornament" viewBox="0 0 56 120" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+                <path d="M28 24 C28 44 28 70 28 118" stroke="#738b6a" stroke-width="2" stroke-linecap="round" fill="none"/>
+                <path d="M28 70 C21 61 18 50 21 43 C27 49 28 60 28 70Z" fill="#7d946f" opacity="0.82"/>
+                <path d="M29 88 C36 78 40 66 37 58 C31 65 29 78 29 88Z" fill="#8ca280" opacity="0.76"/>
+                <g transform="translate(28 18)"><ellipse cx="0" cy="-9" rx="7" ry="11" fill="#f5e7d8" stroke="#cfb095" stroke-width="0.9"/><ellipse cx="9" cy="-1" rx="7" ry="11" transform="rotate(72 9 -1)" fill="#f1dfcd" stroke="#caa78d" stroke-width="0.9"/><ellipse cx="5" cy="9" rx="7" ry="11" transform="rotate(144 5 9)" fill="#f8efe3" stroke="#d8c2ad" stroke-width="0.9"/><ellipse cx="-5" cy="9" rx="7" ry="11" transform="rotate(216 -5 9)" fill="#f3e1d1" stroke="#cfb29a" stroke-width="0.9"/><ellipse cx="-9" cy="-1" rx="7" ry="11" transform="rotate(288 -9 -1)" fill="#f7ecde" stroke="#d8c1ac" stroke-width="0.9"/><circle cx="0" cy="0" r="4.8" fill="#e0bb98"/></g>
+              </svg>
+              <header class="rekening-head animate" style="--delay:0.08s;">
+                <p class="rekening-kicker">Wedding Gift</p>
+                <h2 class="rekening-title serif">Hadiah <span>Tulus</span></h2>
+              </header>
+              <p class="rekening-note serif animate" style="--delay:0.12s;">Cinta, kehadiran dan doa dari mu pada hari pernikahan kami adalah hadiah paling berharga yang bisa kami harapkan untuk kami terima. Dan jika Anda ingin memberi kami sesuatu, kami akan sangat menghargainya.</p>
+              <div class="rekening-hang animate scale" style="--delay:0.14s;--swing-dur:7.4s;--swing-delay:-0.8s;--specimen-swing-angle:1.8deg;--specimen-swing-shift:-2px;">
+                <div class="rekening-card" style="--bank-stripe: linear-gradient(180deg, rgba(0,100,200,0.86), rgba(0,60,150,0.82));">
+                  <div class="rekening-card__top">
+                    <p class="rekening-bank">Bank Central Asia</p>
+                    <span class="rekening-badge" style="--badge-bg: rgba(0,80,180,0.88);">BCA</span>
+                  </div>
+                  <p class="rekening-number serif" id="rekNum1">2190210696</p>
+                  <p class="rekening-name">a/n Farhan Pamungkas</p>
+                  <button class="rekening-copy-btn" data-copy="2190210696" aria-label="Salin nomor rekening BCA">
+                    <svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="9" y="9" width="13" height="13" rx="2"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/></svg>
+                    Salin Nomor
+                  </button>
+                </div>
+              </div>
+              <div class="rekening-sep animate" style="--delay:0.18s;" aria-hidden="true"><span class="rekening-sep__line"></span><span class="rekening-sep__gem"></span><span class="rekening-sep__line"></span></div>
+              <div class="rekening-hang animate scale" style="--delay:0.2s;--swing-dur:7.9s;--swing-delay:-2.4s;--specimen-swing-angle:1.6deg;--specimen-swing-shift:2px;">
+                <div class="rekening-card" style="--bank-stripe: linear-gradient(180deg, rgba(255,140,0,0.86), rgba(200,90,0,0.82));">
+                  <div class="rekening-card__top">
+                    <p class="rekening-bank">Bank Mandiri</p>
+                    <span class="rekening-badge" style="--badge-bg: rgba(220,100,0,0.9);">Mandiri</span>
+                  </div>
+                  <p class="rekening-number serif" id="rekNum2">9000041698763</p>
+                  <p class="rekening-name">a/n Bucika Hasanah Putri</p>
+                  <button class="rekening-copy-btn" data-copy="9000041698763" aria-label="Salin nomor rekening Mandiri">
+                    <svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="9" y="9" width="13" height="13" rx="2"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/></svg>
+                    Salin Nomor
+                  </button>
+                </div>
+              </div>
+              <footer class="rekening-footer animate" style="--delay:0.26s;">
+                <span class="specimen-stamp" aria-hidden="true">Galeri Foto</span>
+                <button type="button" class="specimen-next" id="rekeningGalleryCue" aria-label="Lanjut ke galeri foto">
+                  <svg viewBox="0 0 24 24" fill="none" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 6V18"></path><path d="M7 13L12 18L17 13"></path></svg>
+                </button>
+              </footer>
+            </div>
+          </div>
+        </section>
+
+        <!-- SLIDE 6 — Gallery -->
+        <section class="panel panel--gallery" id="panelGallery" data-panel aria-label="Galeri Foto Farhan dan Chika">
+          <div class="gallery-wrap">
+            <header class="gallery-header animate" style="--delay:0.06s;">
+              <p class="gallery-kicker">Kenangan Kami</p>
+              <h2 class="gallery-title">Our Gallery</h2>
+              <p class="gallery-subtitle">Farhan &amp; Chika — Mei 2026</p>
+            </header>
+            <div class="gallery-book" id="galleryBook">
+              <div class="gallery-pages" id="galleryPages">
+                <div class="gallery-track" id="galleryTrack">
+                  <div class="gallery-page"><div class="gallery-photo-card gallery-photo-card--portrait" style="--card-tilt:-1.2deg;"><div class="gallery-photo-frame"><span class="gallery-tape gallery-tape--top-left"></span><span class="gallery-tape gallery-tape--top-right"></span><img class="gallery-photo-img" src="shaffa-1156 (1).jpg" alt="Chika" loading="lazy" decoding="async" style="--photo-pos:50% 12%;"><div class="gallery-photo-caption"><p class="gallery-photo-caption-text">Chika</p><p class="gallery-photo-caption-sub">Mempelai Wanita</p></div></div></div></div>
+                  <div class="gallery-page"><div class="gallery-photo-card gallery-photo-card--portrait" style="--card-tilt:1.4deg;"><div class="gallery-photo-frame"><span class="gallery-tape gallery-tape--top-left"></span><span class="gallery-tape gallery-tape--top-right"></span><img class="gallery-photo-img" src="shaffa-1079.jpg" alt="Farhan" loading="lazy" decoding="async" style="--photo-pos:42% 10%;"><div class="gallery-photo-caption"><p class="gallery-photo-caption-text">Farhan</p><p class="gallery-photo-caption-sub">Mempelai Pria</p></div></div></div></div>
+                  <div class="gallery-page"><div class="gallery-photo-card" style="--card-tilt:-0.8deg;"><div class="gallery-photo-frame"><span class="gallery-tape gallery-tape--top-left"></span><span class="gallery-tape gallery-tape--top-right"></span><img class="gallery-photo-img" src="shaffa-1083.jpg" alt="Chika" loading="lazy" decoding="async" style="--photo-pos:54% 30%;"><div class="gallery-photo-caption"><p class="gallery-photo-caption-text">Momen Indah</p><p class="gallery-photo-caption-sub">22 january 2026</p></div></div></div></div>
+                  <div class="gallery-page"><div class="gallery-photo-card gallery-photo-card--portrait" style="--card-tilt:1.1deg;"><div class="gallery-photo-frame"><span class="gallery-tape gallery-tape--top-left"></span><span class="gallery-tape gallery-tape--top-right"></span><img class="gallery-photo-img" src="shaffa-1091.jpg" alt="Farhan dan Chika" loading="lazy" decoding="async" style="--photo-pos:50% 32%;"><div class="gallery-photo-caption"><p class="gallery-photo-caption-text">Hari Bahagia</p><p class="gallery-photo-caption-sub">Cipayung, Jakarta</p></div></div></div></div>
+                  <div class="gallery-page"><div class="gallery-photo-card gallery-photo-card--duo" style="--card-tilt:-1.6deg;"><div class="gallery-photo-frame"><span class="gallery-tape gallery-tape--top-left"></span><span class="gallery-tape gallery-tape--top-right"></span><img class="gallery-photo-img" src="shaffa-1039.jpg" alt="Farhan" loading="lazy" decoding="async" style="object-position:44% 8%;"><img class="gallery-photo-img" src="shaffa-1043.jpg" alt="Chika" loading="lazy" decoding="async" style="object-position:52% 10%;"><div class="gallery-photo-caption" style="grid-column:1/-1;"><p class="gallery-photo-caption-text">Farhan &amp; Chika</p><p class="gallery-photo-caption-sub">Bersatu dalam doa</p></div></div></div></div>
+                  <div class="gallery-page"><div class="gallery-photo-card gallery-photo-card--portrait" style="--card-tilt:0.9deg;"><div class="gallery-photo-frame"><span class="gallery-tape gallery-tape--top-left"></span><span class="gallery-tape gallery-tape--top-right"></span><img class="gallery-photo-img" src="shaffa-1362 (1).jpg" alt="Foto" loading="lazy" decoding="async" style="--photo-pos:46% 48%;"><div class="gallery-photo-caption"><p class="gallery-photo-caption-text">Barakallah</p><p class="gallery-photo-caption-sub">Selamanya bersama</p></div></div></div></div>
+                </div>
+                <div class="gallery-swipe-hint" id="gallerySwipeHint" aria-hidden="true">
+                  <div class="gallery-swipe-hint__bar"></div>
+                  <span class="gallery-swipe-hint__label">Geser foto</span>
+                </div>
+              </div>
+            </div>
+            <nav class="gallery-nav animate" style="--delay:0.14s;">
+              <div class="gallery-page-info" aria-live="polite"><span class="gallery-page-num" id="galleryPageNum">01</span><span class="gallery-page-label">of 06</span></div>
+              <div class="gallery-dots" id="galleryDots"></div>
+              <div class="gallery-arrows">
+                <button class="gallery-arrow-btn" id="galleryPrev" aria-label="Foto sebelumnya" disabled><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="15 18 9 12 15 6"></polyline></svg></button>
+                <button class="gallery-arrow-btn" id="galleryNext" aria-label="Foto berikutnya"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="9 18 15 12 9 6"></polyline></svg></button>
+              </div>
+            </nav>
+            <footer class="gallery-footer animate" style="--delay:0.2s;">
+              <span class="specimen-stamp" aria-hidden="true">Penutup</span>
+              <button type="button" class="specimen-next" id="galleryClosingCue" aria-label="Lanjut ke penutup undangan">
+                <svg viewBox="0 0 24 24" fill="none" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 6V18"></path><path d="M7 13L12 18L17 13"></path></svg>
+              </button>
+            </footer>
+          </div>
+        </section>
+
+        <!-- SLIDE 7 — Closing -->
+        <section class="panel panel--closing" id="panelClosing" data-panel aria-label="Penutup Undangan">
+          <div class="panel__content" style="height:100%;display:flex;align-items:center;">
+            <div class="closing-stage">
+              <svg class="closing-ornament" viewBox="0 0 56 120" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+                <path d="M28 24 C28 44 28 70 28 118" stroke="#738b6a" stroke-width="2" stroke-linecap="round" fill="none"/>
+                <path d="M28 70 C21 61 18 50 21 43 C27 49 28 60 28 70Z" fill="#7d946f" opacity="0.82"/>
+                <path d="M29 88 C36 78 40 66 37 58 C31 65 29 78 29 88Z" fill="#8ca280" opacity="0.76"/>
+                <g transform="translate(28 18)"><ellipse cx="0" cy="-9" rx="7" ry="11" fill="#f5e7d8" stroke="#cfb095" stroke-width="0.9"/><ellipse cx="9" cy="-1" rx="7" ry="11" transform="rotate(72 9 -1)" fill="#f1dfcd" stroke="#caa78d" stroke-width="0.9"/><ellipse cx="5" cy="9" rx="7" ry="11" transform="rotate(144 5 9)" fill="#f8efe3" stroke="#d8c2ad" stroke-width="0.9"/><ellipse cx="-5" cy="9" rx="7" ry="11" transform="rotate(216 -5 9)" fill="#f3e1d1" stroke="#cfb29a" stroke-width="0.9"/><ellipse cx="-9" cy="-1" rx="7" ry="11" transform="rotate(288 -9 -1)" fill="#f7ecde" stroke="#d8c1ac" stroke-width="0.9"/><circle cx="0" cy="0" r="4.8" fill="#e0bb98"/></g>
+              </svg>
+              <svg class="closing-bloom closing-bloom--tl" viewBox="0 0 56 120" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+                <path d="M28 24 C28 44 28 70 28 118" stroke="#738b6a" stroke-width="2" stroke-linecap="round" fill="none"/>
+                <path d="M28 70 C21 61 18 50 21 43 C27 49 28 60 28 70Z" fill="#7d946f" opacity="0.82"/>
+                <path d="M29 88 C36 78 40 66 37 58 C31 65 29 78 29 88Z" fill="#8ca280" opacity="0.76"/>
+                <g transform="translate(28 18)"><ellipse cx="0" cy="-9" rx="7" ry="11" fill="#f5e7d8" stroke="#cfb095" stroke-width="0.9"/><ellipse cx="9" cy="-1" rx="7" ry="11" transform="rotate(72 9 -1)" fill="#f1dfcd" stroke="#caa78d" stroke-width="0.9"/><ellipse cx="5" cy="9" rx="7" ry="11" transform="rotate(144 5 9)" fill="#f8efe3" stroke="#d8c2ad" stroke-width="0.9"/><ellipse cx="-5" cy="9" rx="7" ry="11" transform="rotate(216 -5 9)" fill="#f3e1d1" stroke="#cfb29a" stroke-width="0.9"/><ellipse cx="-9" cy="-1" rx="7" ry="11" transform="rotate(288 -9 -1)" fill="#f7ecde" stroke="#d8c1ac" stroke-width="0.9"/><circle cx="0" cy="0" r="4.8" fill="#e0bb98"/></g>
+              </svg>
+              <svg class="closing-bloom closing-bloom--tr" viewBox="0 0 56 120" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+                <path d="M28 24 C28 44 28 70 28 118" stroke="#738b6a" stroke-width="2" stroke-linecap="round" fill="none"/>
+                <path d="M28 70 C21 61 18 50 21 43 C27 49 28 60 28 70Z" fill="#7d946f" opacity="0.82"/>
+                <path d="M29 88 C36 78 40 66 37 58 C31 65 29 78 29 88Z" fill="#8ca280" opacity="0.76"/>
+                <g transform="translate(28 18)"><ellipse cx="0" cy="-9" rx="7" ry="11" fill="#f5e7d8" stroke="#cfb095" stroke-width="0.9"/><ellipse cx="9" cy="-1" rx="7" ry="11" transform="rotate(72 9 -1)" fill="#f1dfcd" stroke="#caa78d" stroke-width="0.9"/><ellipse cx="5" cy="9" rx="7" ry="11" transform="rotate(144 5 9)" fill="#f8efe3" stroke="#d8c2ad" stroke-width="0.9"/><ellipse cx="-5" cy="9" rx="7" ry="11" transform="rotate(216 -5 9)" fill="#f3e1d1" stroke="#cfb29a" stroke-width="0.9"/><ellipse cx="-9" cy="-1" rx="7" ry="11" transform="rotate(288 -9 -1)" fill="#f7ecde" stroke="#d8c1ac" stroke-width="0.9"/><circle cx="0" cy="0" r="4.8" fill="#e0bb98"/></g>
+              </svg>
+              <svg class="closing-bloom closing-bloom--ml" viewBox="0 0 56 120" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+                <path d="M28 24 C28 44 28 70 28 118" stroke="#738b6a" stroke-width="2" stroke-linecap="round" fill="none"/>
+                <path d="M28 70 C21 61 18 50 21 43 C27 49 28 60 28 70Z" fill="#7d946f" opacity="0.82"/>
+                <path d="M29 88 C36 78 40 66 37 58 C31 65 29 78 29 88Z" fill="#8ca280" opacity="0.76"/>
+                <g transform="translate(28 18)"><ellipse cx="0" cy="-9" rx="7" ry="11" fill="#f5e7d8" stroke="#cfb095" stroke-width="0.9"/><ellipse cx="9" cy="-1" rx="7" ry="11" transform="rotate(72 9 -1)" fill="#f1dfcd" stroke="#caa78d" stroke-width="0.9"/><ellipse cx="5" cy="9" rx="7" ry="11" transform="rotate(144 5 9)" fill="#f8efe3" stroke="#d8c2ad" stroke-width="0.9"/><ellipse cx="-5" cy="9" rx="7" ry="11" transform="rotate(216 -5 9)" fill="#f3e1d1" stroke="#cfb29a" stroke-width="0.9"/><ellipse cx="-9" cy="-1" rx="7" ry="11" transform="rotate(288 -9 -1)" fill="#f7ecde" stroke="#d8c1ac" stroke-width="0.9"/><circle cx="0" cy="0" r="4.8" fill="#e0bb98"/></g>
+              </svg>
+              <svg class="closing-bloom closing-bloom--br" viewBox="0 0 56 120" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+                <path d="M28 24 C28 44 28 70 28 118" stroke="#738b6a" stroke-width="2" stroke-linecap="round" fill="none"/>
+                <path d="M28 70 C21 61 18 50 21 43 C27 49 28 60 28 70Z" fill="#7d946f" opacity="0.82"/>
+                <path d="M29 88 C36 78 40 66 37 58 C31 65 29 78 29 88Z" fill="#8ca280" opacity="0.76"/>
+                <g transform="translate(28 18)"><ellipse cx="0" cy="-9" rx="7" ry="11" fill="#f5e7d8" stroke="#cfb095" stroke-width="0.9"/><ellipse cx="9" cy="-1" rx="7" ry="11" transform="rotate(72 9 -1)" fill="#f1dfcd" stroke="#caa78d" stroke-width="0.9"/><ellipse cx="5" cy="9" rx="7" ry="11" transform="rotate(144 5 9)" fill="#f8efe3" stroke="#d8c2ad" stroke-width="0.9"/><ellipse cx="-5" cy="9" rx="7" ry="11" transform="rotate(216 -5 9)" fill="#f3e1d1" stroke="#cfb29a" stroke-width="0.9"/><ellipse cx="-9" cy="-1" rx="7" ry="11" transform="rotate(288 -9 -1)" fill="#f7ecde" stroke="#d8c1ac" stroke-width="0.9"/><circle cx="0" cy="0" r="4.8" fill="#e0bb98"/></g>
+              </svg>
+              <header class="closing-head animate" style="--delay:0.08s;">
+                <p class="closing-kicker">QS. An-Naba : 8</p>
+                <div class="closing-verse">
+                  <p class="closing-verse__arabic" lang="ar" dir="rtl">وَخَلَقْنَاكُمْ أَزْوَاجًا</p>
+                  <p class="closing-verse__translation">And We created you in pairs.</p>
+                </div>
+              </header>
+              <div class="closing-card-wrap animate scale" style="--delay:0.16s;">
+                <article class="closing-card">
+                  <h2 class="closing-card__title serif">Terima<br>Kasih</h2>
+                  <p class="closing-card__copy">Atas doa, restu, dan kehadirannya.</p>
+                </article>
+              </div>
+              <p class="closing-sign serif animate" style="--delay:0.2s;">Farhan &amp; Chika</p>
+              <footer class="closing-footer animate" style="--delay:0.24s;">
+                <span class="specimen-stamp" aria-hidden="true">Selesai</span>
+                <button type="button" class="closing-restart" id="closingRestartCue">Kembali ke Awal</button>
+              </footer>
+            </div>
+          </div>
+        </section>
+
+      </main>
+
+      <button type="button" class="music-toggle" id="musicToggle" aria-label="Putar musik latar" aria-pressed="false">
+        <span class="music-toggle__icon" aria-hidden="true">
+          <svg viewBox="0 0 24 24"><path d="M12 3.75A.75.75 0 0 1 13 4.455v10.59a3.751 3.751 0 1 1-1.5-3.005V8.743l-3.18.91a.75.75 0 0 1-.956-.721V6.224a.75.75 0 0 1 .544-.721l4.092-1.169A.75.75 0 0 1 12 3.75Z"></path></svg>
+        </span>
+        <span class="music-toggle__label">Musik Off</span>
+      </button>
+      <audio id="bgMusic" loop preload="none" playsinline>
+        <source src="Payung Teduh - Akad (Official Music Video) [viW0M5R2BLo].mp3" type="audio/mpeg">
+      </audio>
+
+      <div class="specimen-photo-lightbox" id="specimenPhotoLightbox" aria-hidden="true">
+        <div class="specimen-photo-lightbox__veil" data-photo-close></div>
+        <div class="specimen-photo-lightbox__dialog" role="dialog" aria-modal="true" aria-labelledby="specimenPhotoLightboxName" aria-describedby="specimenPhotoLightboxRole">
+          <button type="button" class="specimen-photo-lightbox__close" id="specimenPhotoLightboxClose" aria-label="Tutup foto">
+            <svg viewBox="0 0 24 24" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 6L6 18"></path><path d="M6 6L18 18"></path></svg>
+          </button>
+          <figure class="specimen-photo-lightbox__card">
+            <div class="specimen-photo-lightbox__frame">
+              <span class="specimen-photo-lightbox__tape specimen-photo-lightbox__tape--left" aria-hidden="true"></span>
+              <span class="specimen-photo-lightbox__tape specimen-photo-lightbox__tape--right" aria-hidden="true"></span>
+              <div class="specimen-photo-lightbox__image-wrap">
+                <img class="specimen-photo-lightbox__image" id="specimenPhotoLightboxImage" src="" alt="" loading="lazy">
+              </div>
+              <figcaption class="specimen-photo-lightbox__caption">
+                <p class="specimen-photo-lightbox__name serif" id="specimenPhotoLightboxName"></p>
+                <p class="specimen-photo-lightbox__role" id="specimenPhotoLightboxRole"></p>
+              </figcaption>
+            </div>
+          </figure>
+        </div>
+      </div>
+    </div>
+  </div>
+  <script src="app.js"></script>
+</body>
+</html>
